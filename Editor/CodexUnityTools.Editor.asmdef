@@ -1,0 +1,8 @@
+{
+  "name": "CodexUnityTools.Editor",
+  "rootNamespace": "CodexUnityTools",
+  "includePlatforms": ["Editor"],
+  "references": ["Unity.AI.Navigation"],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}
